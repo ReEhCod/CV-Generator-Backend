@@ -585,7 +585,7 @@ namespace CvGenerator.Repositories
                 throw new InvalidOperationException("ConsultantInfo must be provided.");
             }
 
-            string baseFileName = $"Consid CV - {resume.ConsultantInfo.FirstName} {resume.ConsultantInfo.LastName} - {resume.Language}";
+            string baseFileName = $"My CV - {resume.ConsultantInfo.FirstName} {resume.ConsultantInfo.LastName} - {resume.Language}";
             string fileExtension = ".docx";
             int fileNumber = 1;
 
