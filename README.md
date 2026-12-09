@@ -14,10 +14,17 @@ The application collects candidate information, processes the data, and generate
 
 ## Tech Stack
 
-- ASP.NET Core
+- .NET 8
+- ASP.NET Core Web API
 - C#
-- OpenXML / Word document generation
+- Entity Framework Core
+- SQL Server
+- Swagger / OpenAPI
+- OpenXML SDK
+- Azure Key Vault
+- Azure Storage
 - Docker
+- GitHub Actions
 
 ## Getting Started
 
